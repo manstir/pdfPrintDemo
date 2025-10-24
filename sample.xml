@@ -1,0 +1,4 @@
+<hello>
+  <message>Hello World from XML!</message>
+  <name>Test User</name>
+</hello>

@@ -1,0 +1,32 @@
+{
+  "name": "pdf-generator-api",
+  "version": "1.0.0",
+  "description": "Backend API that receives XML and generates PDF using react-pdf",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@react-pdf/renderer": "^3.1.14",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "react": "^18.2.0",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5",
+    "@babel/register": "^7.28.3",
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "pdf",
+    "xml",
+    "api",
+    "react-pdf"
+  ],
+  "author": "",
+  "license": "MIT"
+}
