@@ -1,0 +1,20 @@
+<root>
+<header>
+  <version>1.0</version>
+  <documentType>POLIZEIBRIEF_BEFUND</documentType>
+</header>
+<body>
+  <briefkopf>
+    <abteilung>Kriminalpolizei</abteilung>
+    <dienststelle>Polizeipräsidium</dienststelle>
+    <anschrift>Hauptstrasse 1, 8000 Zürich</anschrift>
+    <telefon>01234-567890</telefon>
+  </briefkopf>
+  <befund>Polizeilicher befund</befund>
+  <grund>Grund für die X war am 12.10.2026 die Obt</grund>
+  <signatur>
+  <name>Max Muster</name>
+  <dienstgrad>Hauptkommissar</dienstgrad>
+  </signatur>
+</body>
+</root>
